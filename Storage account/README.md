@@ -315,6 +315,8 @@ Microsoft recommends disabling Shared Key access where possible and using Entra 
 
 # 5. Shared Access Signatures
 
+<img width="1918" height="778" alt="image" src="https://github.com/user-attachments/assets/af0404e3-41e0-4455-9df8-5e722b81721d" />
+
 A **Shared Access Signature**, or SAS, is a signed token granting delegated access to selected storage resources.
 
 A SAS controls:
@@ -871,3 +873,7 @@ AzCopy server-to-server promotion
 ```
 
 That avoids account keys and SAS creation entirely, gives the workflow an auditable identity, and supports least-privilege access.
+
+<img width="1919" height="1080" alt="image" src="https://github.com/user-attachments/assets/09cd0419-5f21-4811-b37d-43d3860ab86c" />
+
+<img width="3024" height="1964" alt="image" src="https://github.com/user-attachments/assets/e52ca90c-5402-406f-9fa1-265ca931a22f" />
