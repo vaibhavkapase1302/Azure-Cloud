@@ -876,4 +876,4 @@ That avoids account keys and SAS creation entirely, gives the workflow an audita
 
 <img width="1919" height="1080" alt="image" src="https://github.com/user-attachments/assets/09cd0419-5f21-4811-b37d-43d3860ab86c" />
 
-<img width="3024" height="1964" alt="image" src="https://github.com/user-attachments/assets/e52ca90c-5402-406f-9fa1-265ca931a22f" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7381b674-62e1-47f8-af8e-977ffcdf95d0" />
